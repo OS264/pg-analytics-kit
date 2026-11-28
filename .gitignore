@@ -1,0 +1,20 @@
+# Local overrides (should not be committed)
+*.local.sql
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# SQL backup files
+*.backup
+*.bak
+
+# Temporary query outputs
+*.out
+*.tmp
+
+# PostgreSQL pg_dump custom format
+*.dump
+
+# Environment variables
+.env
